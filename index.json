@@ -1,242 +1,242 @@
 [
   {
-    "title": "P8 Encapslation principle",
-    "path": "CS144/Lectures/P8 Encapslation principle.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "A day in the life of an app",
-    "path": "CS144/Lectures/p2 A day in the life of an app.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "p3 The four layer Internet model",
-    "path": "CS144/Lectures/p3 The four layer Internet model.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "p4 The IP service model 64",
-    "path": "CS144/Lectures/p4 The IP service model 64.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "p5 A Day in the Life of a Pack",
-    "path": "CS144/Lectures/p5 A Day in the Life of a Pack.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "p6 Packet switching principle",
-    "path": "CS144/Lectures/p6 Packet switching principle.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "p7 Layering Principle",
-    "path": "CS144/Lectures/p7 Layering Principle.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "p9-12 Computer Memory and Byte Order",
+    "title": "P9–12 · Computer Memory and Byte Order",
     "path": "CS144/Lectures/p9-12 Computer Memory and Byte Order.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "Chapter1：Computer Network and Internet",
-    "path": "CS144/Textbook/Chapter1：Computer Network and Internet.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "Chapter2：Application Layer",
-    "path": "CS144/Textbook/Chapter2：Application Layer.md",
-    "date": "2026-12-13T15:46:45+08:00"
-  },
-  {
-    "title": "A shift towards basement",
-    "path": "A shift towards basement.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "A visit to Top dexterous hand company",
-    "path": "A visit to Top dexterous hand company.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "date": "2026-12-10"
   },
   {
     "title": "RSI && AI Research && Evaluator",
     "path": "After Interview/[AfterInterview] ep01 LilianWeng.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "date": "2026-12-09"
   },
   {
-    "title": "Lilian Weng on Recursive Self-Improvement & the Future of AI Research | SGLang Summit 2026 - YouTube",
-    "path": "After Interview/[transcript] Lilian Weng on Recursive Self-Improvement & the Future of AI Research SGLang Summit 2026 - YouTube.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "title": "P7 · Layering Principle",
+    "path": "CS144/Lectures/p7 Layering Principle.md",
+    "date": "2026-12-09"
   },
   {
-    "title": "All hooks in pi",
-    "path": "Agent Internals/All hooks in pi.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Context Compaction：multiple layers",
-    "path": "Agent Internals/Context Compaction：multiple layers.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Permission in claude code",
-    "path": "Agent Internals/Permission in claude code.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "mem0：most popular agent memory architecture？",
-    "path": "Agent Internals/mem0：most popular agent memory architecture？.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "memory？memory！",
-    "path": "Agent Internals/memory？memory！.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "上下文压缩(设计调研与实施方案)",
-    "path": "Agent Internals/pi-compaction-design-zh.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "压缩不足(Under-Compaction)分析",
-    "path": "Agent Internals/pi-undercompaction-analysis-zh.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "【CSAPP】Chapter1 A tour of computer system",
-    "path": "CSAPP/【CSAPP】Chapter1 A tour of computer system.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "【CSAPP】Chapter2 Representing and Manipulating Information",
-    "path": "CSAPP/【CSAPP】Chapter2 Representing and Manipulating Information.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Chapter 3 Matchine-Level Representation of Programs",
-    "path": "CSAPP/【CSAPP】Chapter3 Machine-Level Representation of Programs.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "【CSAPP】for 循环的内存访问错误",
-    "path": "CSAPP/【CSAPP】for 循环的内存访问错误.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "[esp32-pomodoro] EP01：which is esp32 dev board",
-    "path": "ESP32 Pomodoro/[esp32-pomodoro] EP01：which is esp32 dev board.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "First Use of  CachyOS",
-    "path": "First Use of  CachyOS.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "First read of Cordis paper",
-    "path": "First read of Cordis paper.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Gym in Shenzhen",
-    "path": "Gym in Shenzhen.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "How Similarity Search Work",
-    "path": "How Similarity Search Work.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "LF or CRLF",
-    "path": "LF or CRLF.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Lalit‘s blog of vibe coding",
-    "path": "Lalit‘s blog of vibe coding.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Material Available",
-    "path": "Material Available.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Our Product：Difficult field，Nice try",
-    "path": "Our Product：Difficult field，Nice try.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "title": "P8 · Encapsulation Principle",
+    "path": "CS144/Lectures/P8 Encapslation principle.md",
+    "date": "2026-12-09"
   },
   {
     "title": "P=NP？",
     "path": "P=NP？.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "date": "2026-12-09"
   },
   {
-    "title": "Racetrack 1：suppose I were the developer or judge",
-    "path": "Racetrack 1：suppose I were the developer or judge.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Racetrack 3：suppose I were the developer or judge",
-    "path": "Racetrack 3：suppose I were the developer or judge.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "Review of my first hackthon——AIx Origin Summit",
-    "path": "Review of my first hackthon——AIx Origin Summit.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "SGR(Select Graphic Rendition)",
-    "path": "SGR(Select Graphic Rendition).md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "title": "Lilian Weng on Recursive Self-Improvement & the Future of AI Research &#124; SGLang Summit 2026 - YouTube",
+    "path": "After Interview/[transcript] Lilian Weng on Recursive Self-Improvement & the Future of AI Research SGLang Summit 2026 - YouTube.md",
+    "date": "2026-12-09"
   },
   {
     "title": "Shutdown, chaotic and rebuild",
     "path": "Shutdown, chaotic and rebuild.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "date": "2026-12-05"
   },
   {
-    "title": "Slight touch of container",
-    "path": "Slight touch of container.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "title": "P2 · A Day in the Life of an App",
+    "path": "CS144/Lectures/p2 A day in the life of an app.md",
+    "date": "2026-11-29"
   },
   {
-    "title": "Vim the editor is interesting, at least the tutor",
-    "path": "Vim the editor is interesting, at least the tutor.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "title": "P3 · The Four-Layer Internet Model",
+    "path": "CS144/Lectures/p3 The four layer Internet model.md",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "P4 · The IP Service Model",
+    "path": "CS144/Lectures/p4 The IP service model 64.md",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "P5 · A Day in the Life of a Packet",
+    "path": "CS144/Lectures/p5 A Day in the Life of a Pack.md",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "P6 · Packet Switching Principle",
+    "path": "CS144/Lectures/p6 Packet switching principle.md",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Chapter 1 · Computer Networks and the Internet",
+    "path": "CS144/Textbook/Chapter1：Computer Network and Internet.md",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Chapter 2 · Application Layer",
+    "path": "CS144/Textbook/Chapter2：Application Layer.md",
+    "date": "2026-11-25"
+  },
+  {
+    "title": "Chapter 3 · Machine-Level Representation of Programs",
+    "path": "CSAPP/【CSAPP】Chapter3 Machine-Level Representation of Programs.md",
+    "date": "2026-10-10"
+  },
+  {
+    "title": "LF or CRLF",
+    "path": "LF or CRLF.md",
+    "date": "2026-10-10"
   },
   {
     "title": "When will the smaller number in round(x+y) be fully dropped away",
     "path": "When will the smaller number in round(x+y) be fully dropped away.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "date": "2026-10-06"
   },
   {
     "title": "Why human are human",
     "path": "Why human are human.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "date": "2026-10-05"
   },
   {
-    "title": "webs might be useful later",
-    "path": "webs might be useful later.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "title": "Chapter 2 · Representing and Manipulating Information",
+    "path": "CSAPP/【CSAPP】Chapter2 Representing and Manipulating Information.md",
+    "date": "2026-10-02"
+  },
+  {
+    "title": "for 循环的内存访问错误",
+    "path": "CSAPP/【CSAPP】for 循环的内存访问错误.md",
+    "date": "2026-10-02"
+  },
+  {
+    "title": "Vim the editor is interesting, at least the tutor",
+    "path": "Vim the editor is interesting, at least the tutor.md",
+    "date": "2026-10-02"
+  },
+  {
+    "title": "Lalit‘s blog of vibe coding",
+    "path": "Lalit‘s blog of vibe coding.md",
+    "date": "2026-10-01"
+  },
+  {
+    "title": "A shift towards basement",
+    "path": "A shift towards basement.md",
+    "date": "2026-09-30"
+  },
+  {
+    "title": "Chapter 1 · A tour of computer system",
+    "path": "CSAPP/【CSAPP】Chapter1 A tour of computer system.md",
+    "date": "2026-09-30"
+  },
+  {
+    "title": "Material Available",
+    "path": "Material Available.md",
+    "date": "2026-09-30"
+  },
+  {
+    "title": "Our Product：Difficult field，Nice try",
+    "path": "Our Product：Difficult field，Nice try.md",
+    "date": "2026-09-28"
+  },
+  {
+    "title": "Racetrack 1：suppose I were the developer or judge",
+    "path": "Racetrack 1：suppose I were the developer or judge.md",
+    "date": "2026-09-28"
+  },
+  {
+    "title": "Racetrack 3：suppose I were the developer or judge",
+    "path": "Racetrack 3：suppose I were the developer or judge.md",
+    "date": "2026-09-28"
+  },
+  {
+    "title": "EP01：which is esp32 dev board",
+    "path": "ESP32 Pomodoro/[esp32-pomodoro] EP01：which is esp32 dev board.md",
+    "date": "2026-09-18"
+  },
+  {
+    "title": "A visit to Top dexterous hand company",
+    "path": "A visit to Top dexterous hand company.md",
+    "date": "2026-09-15"
   },
   {
     "title": "夏日终章",
     "path": "夏日终章.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "date": "2026-09-15"
   },
   {
-    "title": "【每日一盘棋】EP01_小目单靠的变化",
-    "path": "每日一盘棋/【每日一盘棋】EP01_小目单靠的变化.md",
-    "date": "2026-12-13T15:46:33+08:00"
-  },
-  {
-    "title": "【每日一盘棋】EP02_进攻时的选择",
+    "title": "EP02 进攻时的选择",
     "path": "每日一盘棋/【每日一盘棋】EP02_进攻时的选择.md",
-    "date": "2026-12-13T15:46:33+08:00"
+    "date": "2026-09-11"
+  },
+  {
+    "title": "EP01 小目单靠的变化",
+    "path": "每日一盘棋/【每日一盘棋】EP01_小目单靠的变化.md",
+    "date": "2026-09-09"
+  },
+  {
+    "title": "mem0：most popular agent memory architecture？",
+    "path": "Agent Internals/mem0：most popular agent memory architecture？.md",
+    "date": "2026-09-08"
+  },
+  {
+    "title": "Gym in Shenzhen",
+    "path": "Gym in Shenzhen.md",
+    "date": "2026-09-08"
+  },
+  {
+    "title": "Review of my first hackthon——AIx Origin Summit",
+    "path": "Review of my first hackthon——AIx Origin Summit.md",
+    "date": "2026-09-08"
+  },
+  {
+    "title": "memory？memory！",
+    "path": "Agent Internals/memory？memory！.md",
+    "date": "2026-08-24"
+  },
+  {
+    "title": "上下文压缩(设计调研与实施方案)",
+    "path": "Agent Internals/pi-compaction-design-zh.md",
+    "date": "2026-08-24"
+  },
+  {
+    "title": "压缩不足(Under-Compaction)分析",
+    "path": "Agent Internals/pi-undercompaction-analysis-zh.md",
+    "date": "2026-08-24"
+  },
+  {
+    "title": "Context Compaction：multiple layers",
+    "path": "Agent Internals/Context Compaction：multiple layers.md",
+    "date": "2026-08-21"
+  },
+  {
+    "title": "First read of Cordis paper",
+    "path": "First read of Cordis paper.md",
+    "date": "2026-08-21"
+  },
+  {
+    "title": "Slight touch of container",
+    "path": "Slight touch of container.md",
+    "date": "2026-08-21"
+  },
+  {
+    "title": "First Use of  CachyOS",
+    "path": "First Use of  CachyOS.md",
+    "date": "2026-08-12"
+  },
+  {
+    "title": "All hooks in pi",
+    "path": "Agent Internals/All hooks in pi.md",
+    "date": "2026-08-09"
+  },
+  {
+    "title": "SGR(Select Graphic Rendition)",
+    "path": "SGR(Select Graphic Rendition).md",
+    "date": "2026-08-09"
+  },
+  {
+    "title": "Permission in claude code",
+    "path": "Agent Internals/Permission in claude code.md",
+    "date": "2026-08-08"
+  },
+  {
+    "title": "webs might be useful later",
+    "path": "webs might be useful later.md",
+    "date": "2026-08-08"
+  },
+  {
+    "title": "How Similarity Search Work",
+    "path": "How Similarity Search Work.md",
+    "date": "2026-08-05"
   }
 ]
