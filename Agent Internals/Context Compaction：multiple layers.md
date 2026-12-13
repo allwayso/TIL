@@ -1,3 +1,10 @@
+---
+title: Context Compaction：multiple layers
+series: Agent Internals
+episode:
+tags: [AI Agents, Context Compaction, Claude Code]
+---
+
 ## 尝试解决的问题
 
 想起来之前做的 learn-pi-agent 里面的 compaction ：

@@ -1,3 +1,10 @@
+---
+title: Material Available
+series:
+episode:
+tags: [CSAPP, Systems, Resources]
+---
+
 
 - Chinese version textbook：(https://hansimov.gitbook.io/csapp/)
 - Textbook：[[Computer Systems A Programmer's Perspective(3rd).pdf]]

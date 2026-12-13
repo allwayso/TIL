@@ -1,3 +1,10 @@
+---
+title: mem0：most popular agent memory architecture？
+series: Agent Internals
+episode:
+tags: [AI Agents, Memory, Mem0]
+---
+
 ## 尝试解决的问题
 
 简要的看一眼 mem0 是怎么做的，既然曾经到达过 github trending rank1，自然有其可取之处。

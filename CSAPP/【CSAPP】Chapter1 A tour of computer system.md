@@ -1,3 +1,10 @@
+---
+title: Chapter 1 · A tour of computer system
+series: CSAPP
+episode: 1
+tags: [Systems, Computer Architecture, C]
+---
+
 ## Overview
 
 ## Main text

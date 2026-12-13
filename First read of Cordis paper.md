@@ -1,3 +1,10 @@
+---
+title: First read of Cordis paper
+series:
+episode:
+tags: [Systems, Papers, Composability]
+---
+
 ## 尝试解决的问题
 
 粗读paper，只读概念，争取在一个小时内得到大致框架。内容包括：1intro全文，3.1首段和尾段，3.2开头段，5table2，8conclusion

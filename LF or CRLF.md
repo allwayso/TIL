@@ -1,3 +1,10 @@
+---
+title: LF or CRLF
+series:
+episode:
+tags: [Git, Line Endings, Systems]
+---
+
 ## 2 Different Representation
 
 LF 和 CRLF 是「文件里怎么表示一个换行」的两套约定：

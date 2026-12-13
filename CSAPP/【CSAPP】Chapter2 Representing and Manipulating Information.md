@@ -1,3 +1,10 @@
+---
+title: Chapter 2 · Representing and Manipulating Information
+series: CSAPP
+episode: 2
+tags: [Systems, Data Representation, Floating Point]
+---
+
 ## 2.1 Information Storage
 
 计算机的内存将 8 bit 大小的块（字节）作为最小的寻址单位，每个字节都用从0开始的唯一数字标识，称为地址，整个内存可以看作巨大的字节数组，即虚拟内存，所有地址的集合称为虚拟地址空间。

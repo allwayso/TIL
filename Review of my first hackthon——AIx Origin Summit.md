@@ -1,3 +1,10 @@
+---
+title: Review of my first hackthon——AIx Origin Summit
+series:
+episode:
+tags: [Hackathon, AI Agents, Reflection]
+---
+
 ### 前情提要
 
 8月的黑客松被拒还是挺打击人的，尤其看到同学在参加比赛之后获得的工作机会和结识的人脉之后，感觉有必要参加一次黑客松，于是就报名参加了深圳这场比赛。

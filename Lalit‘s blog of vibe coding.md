@@ -1,3 +1,10 @@
+---
+title: Lalit‘s blog of vibe coding
+series:
+episode:
+tags: [AI, Vibe Coding, Software Design]
+---
+
 link: [Eight years of wanting, three months of building with AI - Lalit Maganti](https://lalitm.com/post/building-syntaqlite-ai/)
 ## The sentences worth remembering
 

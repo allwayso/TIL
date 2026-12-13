@@ -1,3 +1,10 @@
+---
+title: When will the smaller number in round(x+y) be fully dropped away
+series:
+episode:
+tags: [Floating Point, Rounding, IEEE 754]
+---
+
 ### Definition
 
 首先我们规定两计算数都为单精度浮点数(float)，讨论结果为两数之间的最大商。

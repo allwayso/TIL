@@ -1,3 +1,10 @@
+---
+title: memory？memory！
+series: Agent Internals
+episode:
+tags: [AI Agents, Memory, Claude Code]
+---
+
 ## 尝试解决的问题
 
 [[Context Compaction：multiple layers]] 中给出了 CC 和 Pi 的上下文压缩策略，本节展开 memory 系统。

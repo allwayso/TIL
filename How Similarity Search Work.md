@@ -1,3 +1,10 @@
+---
+title: How Similarity Search Work
+series:
+episode:
+tags: [RAG, Embeddings, Vector Search]
+---
+
 ## 尝试理解的问题
 
 最初我的疑问是：对于 RAG 而言，我的检索内容和分块 chunk 的大小往往比较悬殊，使用同样的 embedding 模型得到的 token 长度差距会比较大，这会不会导致检索不精准。

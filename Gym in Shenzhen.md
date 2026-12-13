@@ -1,3 +1,10 @@
+---
+title: Gym in Shenzhen
+series:
+episode:
+tags: [Fitness, Shenzhen]
+---
+
 非常短小的一篇 gym tour
 about 24/7
 干湿分离淋浴室很好

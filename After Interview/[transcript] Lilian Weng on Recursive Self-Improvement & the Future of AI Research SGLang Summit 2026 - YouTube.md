@@ -1,3 +1,10 @@
+---
+title: Lilian Weng on Recursive Self-Improvement & the Future of AI Research | SGLang Summit 2026 - YouTube
+series: After Interview
+episode: 1
+tags: [AI, Research, RSI]
+---
+
 # Lilian Weng on Recursive Self-Improvement & the Future of AI Research | SGLang Summit 2026 - YouTube
 
 https://www.youtube.com/watch?v=un-SX0Egcb8

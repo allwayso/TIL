@@ -1,3 +1,10 @@
+---
+title: Chapter 3 · Machine-Level Representation of Programs
+series: CSAPP
+episode: 3
+tags: [Systems, Assembly, x86-64]
+---
+
 # Chapter 3 Matchine-Level Representation of Programs
 
 高级语言提供了抽象层，在抽象层工作通常是更容易、更稳健的做法，但是即使现在我们不再需要手写汇编语言或者机器代码，能够理解他们依然是重要的。

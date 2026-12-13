@@ -1,3 +1,10 @@
+---
+title: Racetrack 3：suppose I were the developer or judge
+series:
+episode:
+tags: [Accessibility, Haptics, Hackathon]
+---
+
 ## Racetrack 3
 
 赛道3的方向是社会公益，由于影石本身是做影像设备，加上提供的志愿者（残障人士）也基本上都是视障人士，所以大家做的方向大概都是帮助视障人群的。

@@ -1,3 +1,10 @@
+---
+title: 压缩不足(Under-Compaction)分析
+series: Agent Internals
+episode:
+tags: [AI Agents, Context Compaction, Pi]
+---
+
 # 压缩不足(Under-Compaction)分析
 
 > 来源:pi 仓库 git 历史 commit `10a1e1ef`(2025-12-06,"docs: add under-compaction analysis")

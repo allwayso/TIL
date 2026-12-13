@@ -1,3 +1,10 @@
+---
+title: All hooks in pi
+series: Agent Internals
+episode:
+tags: [AI Agents, Pi, Hooks]
+---
+
 ## lifecycle overview
 
  ```

@@ -1,3 +1,10 @@
+---
+title: RSI && AI Research && Evaluator
+series: After Interview
+episode: 1
+tags: [AI, Research, RSI]
+---
+
 # RSI && AI Research && Evaluator
 
 ## Materials

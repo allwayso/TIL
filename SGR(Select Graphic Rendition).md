@@ -1,3 +1,10 @@
+---
+title: SGR(Select Graphic Rendition)
+series:
+episode:
+tags: [Terminal, ANSI, TypeScript]
+---
+
 ## 尝试解决的问题
 
 在给 pi 写一个俄罗斯方块小游戏的时候意外接触到了神秘代码（代码？）：

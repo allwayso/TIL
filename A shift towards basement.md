@@ -1,3 +1,10 @@
+---
+title: A shift towards basement
+series:
+episode:
+tags: [Learning, Reflection, Life]
+---
+
 现在想来，本科阶段最有价值的应该是自由探索的时间，所以今后的重心会重新转向知识体系架构和探索。
 
 当然自学固然需要自律，兴趣驱动也是很重要的部分，对于类似 CSAPP 150h 的课程来说，保持持久的兴趣才是完成课程的关键。

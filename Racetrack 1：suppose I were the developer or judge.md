@@ -1,3 +1,10 @@
+---
+title: Racetrack 1：suppose I were the developer or judge
+series:
+episode:
+tags: [Hackathon, Cameras, Product Design]
+---
+
 其实前两场黑客松就意识到了，对于黑客松而言，社交或许比做出产品更为重要。但是性格使然，之前都没有主动找别人聊过天，这次至少在游园会的时候把赛道1和3的队伍都基本聊了一遍。所以这次复盘先不聊我们自己的项目，先看看别人是怎么想，怎么做的。
 
 > 这次影像黑客松的三个赛道分别是 影像产品开发、影像内容创作、社会公益，我们选择的是赛道一。

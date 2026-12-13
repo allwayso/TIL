@@ -1,3 +1,10 @@
+---
+title: 上下文压缩(设计调研与实施方案)
+series: Agent Internals
+episode:
+tags: [AI Agents, Context Compaction, Pi]
+---
+
 # 上下文压缩(设计调研与实施方案)
 
 > 来源:pi 仓库 git 历史 commit `5daef11b`(2025-12-02,"Add compaction research and implementation plan")

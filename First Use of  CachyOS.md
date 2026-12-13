@@ -1,3 +1,10 @@
+---
+title: First Use of  CachyOS
+series:
+episode:
+tags: [Linux, CachyOS]
+---
+
 ### 尝试解决的问题
 
 拿到了一个古早废弃 dell 笔记本，决定初尝 linux 系统，在神秘网站上看到 cachyOS 下载量很高，遂下载

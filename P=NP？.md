@@ -1,3 +1,10 @@
+---
+title: P=NP？
+series:
+episode:
+tags: [Algorithms, Complexity Theory, P vs NP]
+---
+
 - 漫士沉思录：https://www.bilibili.com/video/BV1Ntxr6xE7Y
 - zh-Wiki：[P/NP问题 - 维基百科，自由的百科全书](https://zh.wikipedia.org/wiki/P/NP%E9%97%AE%E9%A2%98)
 - Wiki：[P versus NP problem - Wikipedia](https://en.wikipedia.org/wiki/P_versus_NP_problem)

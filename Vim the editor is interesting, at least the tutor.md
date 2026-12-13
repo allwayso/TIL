@@ -1,3 +1,10 @@
+---
+title: Vim the editor is interesting, at least the tutor
+series:
+episode:
+tags: [Vim, Tools]
+---
+
 <div style="text-align: center;">
     <img src="someSentenceWroteInVimTutor.png" width="400" />
     <div style="font-size: 0.85em; color: #888; margin-top: 5px;">vimtutor</div>

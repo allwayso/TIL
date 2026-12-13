@@ -1,3 +1,10 @@
+---
+title: Shutdown, chaotic and rebuild
+series:
+episode:
+tags: [Life, Reflection, Learning]
+---
+
 csapp 在连续更新了很多章之后，戛然而止。回想起来应该是黑客松打断了这个进程，不过或许潜意识里我还是觉得这一部分有些枯燥了，甚至还没有开始做第一个 lab，令人感慨。
 
 这段时间堪称 chaotic，一些零零碎碎的事情把时间填满了，尤其是以撒。似乎进入了一个循环，在一段时间之后人会感觉空虚，游戏、踢球只是用棉花把空虚填上，并不能弥合裂缝。

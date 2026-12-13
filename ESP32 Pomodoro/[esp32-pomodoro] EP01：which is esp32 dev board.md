@@ -1,3 +1,10 @@
+---
+title: EP01：which is esp32 dev board
+series: ESP32 Pomodoro
+episode: 1
+tags: [ESP32, Embedded Systems, PlatformIO]
+---
+
 ## esp32-pomodoro plan
 
 出于对硬件的好奇，我决定用我的业余时间（全部时间？）学习一下 esp32。为什么是 esp32呢？大概是因为套件便宜+生态丰富吧。

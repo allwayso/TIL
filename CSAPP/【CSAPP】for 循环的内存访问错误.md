@@ -1,3 +1,10 @@
+---
+title: for 循环的内存访问错误
+series: CSAPP
+episode:
+tags: [C, Debugging, Memory]
+---
+
 ```c
 /* WARNING: This is buggy code */
 float sum_elements(float a[], unsigned length) {

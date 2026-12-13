@@ -1,3 +1,10 @@
+---
+title: Permission in claude code
+series: Agent Internals
+episode:
+tags: [AI Agents, Claude Code, Permissions]
+---
+
 ## 尝试理解的问题
 
 如题，claude code 中的权限管理。lcc（learn-claude-code）中的源码部分对这里进行了简化，将 tool_call 的权限策略简化为三层：ask、allow、deny，三层闸门依次为 `check_deny_list`、`check_rules` 和 `ask_user`，其中 deny 规则由单个 `DENY_LIST` 管理。

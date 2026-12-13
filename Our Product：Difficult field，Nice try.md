@@ -1,3 +1,10 @@
+---
+title: Our Product：Difficult field，Nice try
+series:
+episode:
+tags: [Digital Humans, 3D, Hackathon]
+---
+
 ## What about 3D screen mate
 
 我们尝试了 3D 桌面伴侣，说实话，非常艰难。既然要做3D，那其中很重要的一点就是要真，那么人物建模、动画、语音、思考全都要真，这是非常困难的事，每一步都很难。

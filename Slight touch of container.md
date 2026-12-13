@@ -1,3 +1,10 @@
+---
+title: Slight touch of container
+series:
+episode:
+tags: [Docker, Containers, Docker Compose]
+---
+
 ## 尝试解决的问题
 
 [[First read of Cordis paper#偶遇容器]]中给出了遇到 container 这个概念的情景，我希望能够对 container、image、registry 和 docker compose 产生基本的了解
