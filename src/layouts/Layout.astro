@@ -1,0 +1,110 @@
+---
+import '@fontsource-variable/newsreader';
+import '@fontsource-variable/source-sans-3';
+import '../styles/site.css';
+const { title } = Astro.props;
+const nav = [['Writing', '/writing/'], ['Series', '/series/'], ['About', '/about/']];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title ? title + ' · allwayso' : 'Shown Lin · allwayso'}</title>
+    <link rel="icon" href="/seal.svg" />
+    <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="allwayso" />
+    <script is:inline>
+      document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';
+    </script>
+  </head>
+  <body>
+    <header class="masthead">
+      <a href="/" class="brand">allwayso</a>
+      <nav aria-label="Main">
+        {nav.map(([label, href]) => <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+      </nav>
+      <div class="tools">
+        <button id="search" aria-label="Search writing" title="Search (Ctrl / Cmd + K)">Search</button>
+        <button id="theme" title="Switch color theme"><span>Dark</span><span>Light</span></button>
+      </div>
+    </header>
+    <main><slot /></main>
+    <footer>
+      <span>© {new Date().getFullYear()} Shown Lin</span>
+      <a href="https://github.com/allwayso">GitHub</a>
+      <a href="mailto:2024302131051@whu.edu.cn">Email</a>
+      <a href="/rss.xml">RSS</a>
+    </footer>
+    <dialog aria-label="Search writing">
+      <form method="dialog">
+        <input autofocus type="search" placeholder="Search writing…" aria-label="Search writing" />
+        <button>Close</button>
+      </form>
+      <div id="results" aria-live="polite"></div>
+    </dialog>
+    <script>
+      const root = document.documentElement;
+      document.querySelector('#theme')!.addEventListener('click', () => {
+        root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        localStorage.setItem('theme', root.dataset.theme);
+      });
+
+      const dialog = document.querySelector('dialog')!;
+      const field = dialog.querySelector('input')!;
+      const results = dialog.querySelector('#results')!;
+      type Note = { name: string, title: string, label: string, href: string, body: string, tags: string[] };
+      let index: Note[] | undefined;
+
+      function showMatches() {
+        if (!index) return;
+        const term = field.value.trim().toLowerCase();
+        results.replaceChildren();
+        for (const note of index) {
+          const offset = note.body.toLowerCase().indexOf(term);
+          const metadata = [note.name, note.title, note.label, ...note.tags];
+          if (offset < 0 && !metadata.some(text => text.toLowerCase().includes(term))) continue;
+          const link = document.createElement('a');
+          link.href = note.href;
+          link.textContent = note.title;
+          const detail = document.createElement('small');
+          detail.textContent = term && offset >= 0
+            ? note.body.slice(Math.max(0, offset - 25), offset + term.length + 56)
+            : [...new Set([note.label, ...note.tags])].join(' · ');
+          link.append(detail);
+          results.append(link);
+        }
+        if (!results.childElementCount) results.textContent = 'No matching notes.';
+        results.scrollTop = 0;
+      }
+      async function openSearch() {
+        dialog.showModal();
+        field.select();
+        try {
+          if (!index) {
+            results.textContent = 'Loading…';
+            const response = await fetch('/search.json');
+            index = await response.json();
+          }
+          showMatches();
+        } catch {
+          results.textContent = 'Could not load writing. Close and try again.';
+        }
+      }
+      field.addEventListener('input', showMatches);
+      field.addEventListener('keydown', event => {
+        if (event.key === 'Enter') {
+          event.preventDefault();
+          results.querySelector('a')?.click();
+        }
+      });
+      document.querySelector('#search')!.addEventListener('click', openSearch);
+      dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+      document.addEventListener('keydown', event => {
+        if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+          event.preventDefault();
+          openSearch();
+        }
+      });
+    </script>
+  </body>
+</html>

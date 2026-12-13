@@ -1,0 +1,11 @@
+---
+import { series } from '../lib/notes';
+---
+<ul class="series-list">
+  {series.map(item => {
+    const count = item.articles.length;
+    return <li><a href={'/series/' + item.id + '/'}>
+      <span>{item.title}</span><small>{count} {count === 1 ? 'post' : 'posts'}</small>
+    </a></li>;
+  })}
+</ul>

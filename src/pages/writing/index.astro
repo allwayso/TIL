@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Entries from '../../components/Entries.astro';
+import { articles } from '../../lib/notes';
+const years = [...new Set(articles.map(note => note.date.slice(0, 4)))];
+---
+<Layout title="Writing">
+  <h1 class="page-title">Writing</h1>
+  {years.map(year => <section>
+    <div class="section-head"><h2>{year}</h2></div>
+    <Entries items={articles.filter(note => note.date.startsWith(year))} />
+  </section>)}
+</Layout>

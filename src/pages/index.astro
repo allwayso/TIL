@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Entries from '../components/Entries.astro';
+import Series from '../components/Series.astro';
+import { articles } from '../lib/notes';
+---
+<Layout>
+  <section class="intro">
+    <div>
+      <h1>Shown Lin</h1>
+      <p>Remote Sensing & Computer Science at WHU.<br />I write about AI agents, systems, and everyday life.</p>
+      <a class="more" href="/about/">More about me</a>
+    </div>
+    <img src="/luojia.webp" width="1983" height="793" alt="A pen and ink view of Wuhan University above East Lake" />
+  </section>
+  <section>
+    <div class="section-head">
+      <h2>Recent writing</h2>
+      <a href="/writing/" class="more">All writing</a>
+    </div>
+    <Entries items={articles.slice(0, 6)} year />
+  </section>
+  <section>
+    <div class="section-head"><h2>Series</h2></div>
+    <Series />
+  </section>
+</Layout>

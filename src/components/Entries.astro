@@ -1,0 +1,15 @@
+---
+import { formatDate } from '../lib/notes';
+const { items, year = false } = Astro.props;
+---
+<ul class="entries">
+  {items.map(note => (
+    <li>
+      <a href={note.href}>
+        <time datetime={note.date}>{formatDate(note.date, year)}</time>
+        <span class="entry-title">{note.title}</span>
+        <span class="topic">{note.label}</span>
+      </a>
+    </li>
+  ))}
+</ul>

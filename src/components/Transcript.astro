@@ -1,0 +1,21 @@
+---
+import { render } from '../lib/render';
+const { note } = Astro.props;
+---
+<section class="transcript" data-lang="both">
+  <div class="language" role="group" aria-label="Transcript language">
+    <button data-view="both" aria-pressed="true">双语</button>
+    <button data-view="zh" aria-pressed="false">中文</button>
+    <button data-view="en" aria-pressed="false">English</button>
+  </div>
+  <div set:html={render(note.body, true)}></div>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('.transcript').forEach(section => {
+    const buttons = section.querySelectorAll<HTMLButtonElement>('[data-view]');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      section.dataset.lang = button.dataset.view;
+      buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    }));
+  });
+</script>

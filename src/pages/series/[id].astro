@@ -1,0 +1,15 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Entries from '../../components/Entries.astro';
+import { series } from '../../lib/notes';
+import { ArrowLeft } from '@lucide/astro';
+export function getStaticPaths() {
+  return series.map(item => ({ params: { id: item.id }, props: { item } }));
+}
+const { item } = Astro.props;
+---
+<Layout title={item.title}>
+  <a class="back" href="/series/"><ArrowLeft /> Series</a>
+  <h1>{item.title}</h1>
+  <Entries items={item.articles} year />
+</Layout>

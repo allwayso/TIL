@@ -1,0 +1,37 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Transcript from '../../components/Transcript.astro';
+import { notes, formatDate } from '../../lib/notes';
+import { render } from '../../lib/render';
+import { ArrowLeft, ArrowUpRight } from '@lucide/astro';
+import 'katex/dist/katex.min.css';
+import 'highlight.js/styles/github-dark.css';
+import '../../styles/prose.css';
+
+export function getStaticPaths() {
+  return notes.map(note => ({ params: { slug: note.slug }, props: { note } }));
+}
+
+const { note } = Astro.props;
+const transcript = notes.find(item => item.transcript && note.body.includes('[[' + item.name + ']]'));
+const source = 'https://github.com/allwayso/TIL/blob/main/' + note.path.split('/').map(encodeURIComponent).join('/');
+---
+<Layout title={note.title}>
+  <article class="reading">
+    <a class="back" href="/writing/"><ArrowLeft /> All writing</a>
+    <h1>{note.title}</h1>
+    <div class="byline">
+      <time datetime={note.date}>{formatDate(note.date)}</time>
+      {note.collection && <a href={'/series/' + note.collection.id + '/'}>{note.label}</a>}
+      {note.tags.length > 0 && <span class="tags">{note.tags.join(' · ')}</span>}
+      <a href={source}>GitHub <ArrowUpRight /></a>
+    </div>
+    <div class="prose" lang="zh-CN">
+      {note.transcript ? <Transcript note={note} /> : <div set:html={render(note.body)} />}
+      {transcript && <details open>
+        <summary>双语访谈记录</summary>
+        <Transcript note={transcript} />
+      </details>}
+    </div>
+  </article>
+</Layout>
