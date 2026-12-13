@@ -12,10 +12,16 @@ jobs:
     permissions:
       contents: write  # required for git push
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0  # full history for git log
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
 
       - name: Generate index.json
         run: node scripts/generate-index.js
@@ -45,7 +51,7 @@ jobs:
           fi
 
           cp "$RUNNER_TEMP/index.json" index.json
-          git add -A
+          git add -- index.json
           if git diff --cached --quiet; then
             echo "index.json 无变化，跳过提交"
           else

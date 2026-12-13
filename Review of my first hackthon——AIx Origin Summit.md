@@ -1,5 +1,6 @@
 ---
 title: Review of my first hackthon——AIx Origin Summit
+date: 2026-09-08
 series:
 episode:
 tags: [Hackathon, AI Agents, Reflection]

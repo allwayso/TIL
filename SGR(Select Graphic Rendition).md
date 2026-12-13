@@ -1,5 +1,6 @@
 ---
 title: SGR(Select Graphic Rendition)
+date: 2026-08-09
 series:
 episode:
 tags: [Terminal, ANSI, TypeScript]

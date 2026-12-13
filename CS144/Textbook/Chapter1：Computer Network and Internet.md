@@ -1,5 +1,6 @@
 ---
 title: Chapter 1 · Computer Networks and the Internet
+date: 2026-11-29
 series: CS144 · Textbook
 episode: 1
 tags: [CS144, Networking, Internet]

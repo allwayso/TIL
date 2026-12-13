@@ -1,5 +1,6 @@
 ---
 title: All hooks in pi
+date: 2026-08-09
 series: Agent Internals
 episode:
 tags: [AI Agents, Pi, Hooks]

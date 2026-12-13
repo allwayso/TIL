@@ -1,5 +1,6 @@
 ---
 title: First Use of  CachyOS
+date: 2026-08-12
 series:
 episode:
 tags: [Linux, CachyOS]

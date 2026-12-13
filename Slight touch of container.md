@@ -1,5 +1,6 @@
 ---
 title: Slight touch of container
+date: 2026-08-21
 series:
 episode:
 tags: [Docker, Containers, Docker Compose]

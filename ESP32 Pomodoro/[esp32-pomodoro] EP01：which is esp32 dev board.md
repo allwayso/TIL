@@ -1,5 +1,6 @@
 ---
 title: EP01：which is esp32 dev board
+date: 2026-09-18
 series: ESP32 Pomodoro
 episode: 1
 tags: [ESP32, Embedded Systems, PlatformIO]

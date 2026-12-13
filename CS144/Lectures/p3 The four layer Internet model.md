@@ -1,5 +1,6 @@
 ---
 title: P3 · The Four-Layer Internet Model
+date: 2026-11-29
 series: CS144 · Lectures
 episode: 3
 tags: [CS144, Networking, Protocol Layers]

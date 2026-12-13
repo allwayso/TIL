@@ -1,5 +1,6 @@
 ---
 title: Material Available
+date: 2026-09-30
 series:
 episode:
 tags: [CSAPP, Systems, Resources]

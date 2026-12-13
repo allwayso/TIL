@@ -1,5 +1,6 @@
 ---
 title: RSI && AI Research && Evaluator
+date: 2026-12-09
 series: After Interview
 episode: 1
 tags: [AI, Research, RSI]

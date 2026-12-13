@@ -1,5 +1,6 @@
 ---
 title: P6 · Packet Switching Principle
+date: 2026-11-29
 series: CS144 · Lectures
 episode: 6
 tags: [CS144, Networking, Packet Switching]

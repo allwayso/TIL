@@ -1,5 +1,6 @@
 ---
 title: When will the smaller number in round(x+y) be fully dropped away
+date: 2026-10-06
 series:
 episode:
 tags: [Floating Point, Rounding, IEEE 754]

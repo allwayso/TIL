@@ -1,5 +1,6 @@
 ---
 title: Chapter 3 · Machine-Level Representation of Programs
+date: 2026-10-10
 series: CSAPP
 episode: 3
 tags: [Systems, Assembly, x86-64]

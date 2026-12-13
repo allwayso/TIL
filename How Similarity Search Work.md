@@ -1,5 +1,6 @@
 ---
 title: How Similarity Search Work
+date: 2026-08-05
 series:
 episode:
 tags: [RAG, Embeddings, Vector Search]

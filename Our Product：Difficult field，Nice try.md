@@ -1,5 +1,6 @@
 ---
 title: Our Product：Difficult field，Nice try
+date: 2026-09-28
 series:
 episode:
 tags: [Digital Humans, 3D, Hackathon]

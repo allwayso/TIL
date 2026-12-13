@@ -1,5 +1,6 @@
 ---
 title: P4 · The IP Service Model
+date: 2026-11-29
 series: CS144 · Lectures
 episode: 4
 tags: [CS144, Networking, IP]

@@ -1,5 +1,6 @@
 ---
 title: P8 · Encapsulation Principle
+date: 2026-12-09
 series: CS144 · Lectures
 episode: 8
 tags: [CS144, Networking, Encapsulation]

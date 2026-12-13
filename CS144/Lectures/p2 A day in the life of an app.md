@@ -1,5 +1,6 @@
 ---
 title: P2 · A Day in the Life of an App
+date: 2026-11-29
 series: CS144 · Lectures
 episode: 2
 tags: [CS144, Networking, Network Applications]

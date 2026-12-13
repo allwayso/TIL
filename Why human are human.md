@@ -1,5 +1,6 @@
 ---
 title: Why human are human
+date: 2026-10-05
 series:
 episode:
 tags: [Life, Philosophy, Reflection]

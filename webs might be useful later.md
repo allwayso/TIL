@@ -1,5 +1,6 @@
 ---
 title: webs might be useful later
+date: 2026-08-08
 series:
 episode:
 tags: [Resources, AI Agents, Tools]

@@ -1,5 +1,6 @@
 ---
 title: for 循环的内存访问错误
+date: 2026-10-02
 series: CSAPP
 episode:
 tags: [C, Debugging, Memory]

@@ -1,5 +1,6 @@
 ---
 title: Context Compaction：multiple layers
+date: 2026-08-21
 series: Agent Internals
 episode:
 tags: [AI Agents, Context Compaction, Claude Code]

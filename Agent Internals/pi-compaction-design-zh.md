@@ -1,5 +1,6 @@
 ---
 title: 上下文压缩(设计调研与实施方案)
+date: 2026-08-24
 series: Agent Internals
 episode:
 tags: [AI Agents, Context Compaction, Pi]

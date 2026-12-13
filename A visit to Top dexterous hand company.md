@@ -1,5 +1,6 @@
 ---
 title: A visit to Top dexterous hand company
+date: 2026-09-15
 series:
 episode:
 tags: [Robotics, Dexterous Hands]

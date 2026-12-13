@@ -1,5 +1,6 @@
 ---
 title: First read of Cordis paper
+date: 2026-08-21
 series:
 episode:
 tags: [Systems, Papers, Composability]

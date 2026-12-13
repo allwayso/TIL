@@ -1,5 +1,6 @@
 ---
 title: Chapter 2 · Representing and Manipulating Information
+date: 2026-10-02
 series: CSAPP
 episode: 2
 tags: [Systems, Data Representation, Floating Point]

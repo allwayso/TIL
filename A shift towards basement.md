@@ -1,5 +1,6 @@
 ---
 title: A shift towards basement
+date: 2026-09-30
 series:
 episode:
 tags: [Learning, Reflection, Life]

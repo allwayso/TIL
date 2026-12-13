@@ -1,5 +1,6 @@
 ---
 title: P7 · Layering Principle
+date: 2026-12-09
 series: CS144 · Lectures
 episode: 7
 tags: [CS144, Networking, Protocol Layers]

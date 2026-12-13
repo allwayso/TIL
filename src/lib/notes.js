@@ -1,6 +1,4 @@
-import { execFileSync } from 'node:child_process';
-import { statSync } from 'node:fs';
-import { parse } from 'yaml';
+import readMetadata from '../../scripts/note-metadata.cjs';
 
 const sources = import.meta.glob(
   ['/**/*.md', '!/**/README.md', '!/**/node_modules/**', '!/.*/**', '!/dist/**'],
@@ -28,45 +26,6 @@ function collectionFor(title) {
   return { title, id: seriesIds.get(title) };
 }
 
-// Read dates in one Git invocation and fall back to local dates for new drafts.
-const dates = new Map();
-const movedDates = new Map();
-try {
-  const history = execFileSync('git', [
-    '-c', 'core.quotePath=false', 'log', '--format=%cI', '--name-only', '--', '*.md'
-  ], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
-  let date;
-  for (const line of history.split(/\r?\n/)) {
-    if (/^\d{4}-\d\d-\d\dT/.test(line) && !line.endsWith('.md')) date = line;
-    else if (line.endsWith('.md') && !dates.has(line)) {
-      dates.set(line, date);
-      // Keep a moved note in its original place in the archive before commit.
-      const filename = line.split('/').pop();
-      if (!sources['/' + line] && !movedDates.has(filename)) movedDates.set(filename, date);
-    }
-  }
-} catch {
-  console.warn('No Git history available, using file timestamps.');
-}
-
-function readNote(source, path) {
-  const header = source.match(/^\uFEFF?---[ \t]*\r?\n([\s\S]*?)^---[ \t]*\r?$/m);
-  if (!header || header.index !== 0) return { body: source.trim(), tags: [] };
-  try {
-    const data = parse(header[1]) ?? {};
-    const tags = Array.isArray(data.tags) ? data.tags : [data.tags];
-    return {
-      title: data.title?.trim(),
-      collection: collectionFor(data.series?.trim()),
-      episode: Number(data.episode) || null,
-      tags: tags.filter(tag => typeof tag === 'string' && tag.trim()).map(tag => tag.trim()),
-      body: source.slice(header[0].length).trim(),
-    };
-  } catch (error) {
-    throw new Error('Invalid frontmatter in ' + path + ': ' + error.message);
-  }
-}
-
 export function slugify(value) {
   return value.normalize('NFKC').toLowerCase().replace(/=/g, '-equals-')
     .replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
@@ -76,8 +35,12 @@ const slugs = new Set();
 export const notes = Object.entries(sources).map(([file, source]) => {
   const path = file.slice(1);
   const name = path.split('/').pop().slice(0, -3);
-  const { title, collection, episode, tags, body } = readNote(source, path);
-  const date = dates.get(path) || movedDates.get(name + '.md') || statSync(path).mtime.toISOString();
+  const { data, date, body } = readMetadata(source, path);
+  const title = data.title?.trim();
+  const collection = collectionFor(data.series?.trim());
+  const episode = Number(data.episode) || null;
+  const tags = (Array.isArray(data.tags) ? data.tags : [data.tags])
+    .filter(tag => typeof tag === 'string' && tag.trim()).map(tag => tag.trim());
   const transcript = name.startsWith('[transcript]');
   const heading = body.match(/^# +(.+)$/m)?.[1];
   let slug = slugify(name) || 'note';

@@ -1,5 +1,6 @@
 ---
 title: Permission in claude code
+date: 2026-08-08
 series: Agent Internals
 episode:
 tags: [AI Agents, Claude Code, Permissions]

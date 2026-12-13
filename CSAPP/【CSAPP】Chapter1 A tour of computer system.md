@@ -1,5 +1,6 @@
 ---
 title: Chapter 1 · A tour of computer system
+date: 2026-09-30
 series: CSAPP
 episode: 1
 tags: [Systems, Computer Architecture, C]

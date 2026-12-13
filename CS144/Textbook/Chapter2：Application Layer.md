@@ -1,5 +1,6 @@
 ---
 title: Chapter 2 · Application Layer
+date: 2026-11-25
 series: CS144 · Textbook
 episode: 2
 tags: [CS144, Networking, Application Layer]

@@ -1,5 +1,6 @@
 ---
 title: P=NP？
+date: 2026-12-09
 series:
 episode:
 tags: [Algorithms, Complexity Theory, P vs NP]

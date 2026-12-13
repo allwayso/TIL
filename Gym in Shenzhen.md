@@ -1,5 +1,6 @@
 ---
 title: Gym in Shenzhen
+date: 2026-09-08
 series:
 episode:
 tags: [Fitness, Shenzhen]

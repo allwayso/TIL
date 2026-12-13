@@ -1,5 +1,6 @@
 ---
 title: memory？memory！
+date: 2026-08-24
 series: Agent Internals
 episode:
 tags: [AI Agents, Memory, Claude Code]

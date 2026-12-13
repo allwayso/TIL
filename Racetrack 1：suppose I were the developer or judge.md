@@ -1,5 +1,6 @@
 ---
 title: Racetrack 1：suppose I were the developer or judge
+date: 2026-09-28
 series:
 episode:
 tags: [Hackathon, Cameras, Product Design]

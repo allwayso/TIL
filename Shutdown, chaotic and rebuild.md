@@ -1,5 +1,6 @@
 ---
 title: Shutdown, chaotic and rebuild
+date: 2026-12-05
 series:
 episode:
 tags: [Life, Reflection, Learning]

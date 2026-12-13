@@ -1,5 +1,6 @@
 ---
 title: Lalit‘s blog of vibe coding
+date: 2026-10-01
 series:
 episode:
 tags: [AI, Vibe Coding, Software Design]

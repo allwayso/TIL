@@ -1,5 +1,6 @@
 ---
 title: LF or CRLF
+date: 2026-10-10
 series:
 episode:
 tags: [Git, Line Endings, Systems]

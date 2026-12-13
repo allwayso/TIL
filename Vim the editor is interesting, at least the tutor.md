@@ -1,5 +1,6 @@
 ---
 title: Vim the editor is interesting, at least the tutor
+date: 2026-10-02
 series:
 episode:
 tags: [Vim, Tools]

@@ -1,5 +1,6 @@
 ---
 title: mem0：most popular agent memory architecture？
+date: 2026-09-08
 series: Agent Internals
 episode:
 tags: [AI Agents, Memory, Mem0]

@@ -1,5 +1,6 @@
 ---
 title: P5 · A Day in the Life of a Packet
+date: 2026-11-29
 series: CS144 · Lectures
 episode: 5
 tags: [CS144, Networking, TCP]

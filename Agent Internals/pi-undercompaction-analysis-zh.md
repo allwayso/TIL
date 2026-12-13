@@ -1,5 +1,6 @@
 ---
 title: 压缩不足(Under-Compaction)分析
+date: 2026-08-24
 series: Agent Internals
 episode:
 tags: [AI Agents, Context Compaction, Pi]

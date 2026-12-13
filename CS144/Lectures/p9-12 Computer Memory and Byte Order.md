@@ -1,5 +1,6 @@
 ---
 title: P9–12 · Computer Memory and Byte Order
+date: 2026-12-10
 series: CS144 · Lectures
 episode: 9
 tags: [CS144, Networking, Endianness]
