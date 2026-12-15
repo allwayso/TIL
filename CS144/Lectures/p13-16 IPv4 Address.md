@@ -1,7 +1,7 @@
 ---
 title: p13-16 · IPv4 Address
 date: 2026-12-15
-series: CS144 · Textbook
+series: CS144 · Lectures
 episode: 13
 tags: [CS144,address,netmask]
 ---
