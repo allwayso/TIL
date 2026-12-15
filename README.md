@@ -19,3 +19,5 @@ tags: [AI, Research, RSI]
 博客按 `series` 归类。独立文章将 `series` 留空，没有期号时将 `episode` 留空。`tags` 填写 1–3 个主题标签，可用于站内搜索。
 
 推送到 `main` 后，GitHub Actions 会自动部署到 [allwayso.top](https://allwayso.top/)。Markdown 更新也会同步到 [GitHub 主页](https://github.com/allwayso)。
+
+本地预览、自动发布、域名与 HTTPS 配置，以及代理访问问题的排查方法，见[博客部署与排障指南](docs/deployment/README.md)。
