@@ -5,8 +5,8 @@ series: CS144 · Lectures
 episode: 13
 tags: [CS144,address,netmask]
 ---
+conclusion: 本节主要提及 IPv4 的掩码原理、构成以及分配方法
 
-conclusion:
 IPv4 format:
 - goal: to uniquely identify a host in an IPv4 network
 - format: 32 bits long, devided into 4 parts
