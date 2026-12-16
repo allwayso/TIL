@@ -6,26 +6,17 @@ episode: 20
 tags: [CS144,forwarding]
 ---
 
-```
-      主机 A                 路由器 Gateway                 主机 B
-  ┌──────────┐          ┌───────────────────┐          ┌──────────┐
-  │          │          │                   │          │          │
-  │    A     ├──────────┤ G1             G2 ├──────────┤    B     │
-  │          │          │                   │          │          │
-  └──────────┘          └───────────────────┘          └──────────┘
-
-  192.168.0.5       192.168.0.1     171.43.22.8       171.43.22.5
-     MAC_A             MAC_G1          MAC_G2            MAC_B
-
-  └──────── 左侧局域网 ────────┘    └──────── 右侧局域网 ────────┘
-```
+<div style="text-align: center;">
+    <img src="Pasted image 20261216150007.png" width="600" />
+    <div style="font-size: 0.85em; color: #888; margin-top: 5px;">图 1：example of why and how ARP</div>
+</div>
 
 conclusion: 当只知道目标的 IP 地址而不知道链路层地址时，使用 ARP 来获取链路层地址。本节还稍微讨论了一下链路层的工作。
 
 main example:
-	- Case: now host A wants to send a package to host B, but it doesn't have the link layer address of Gateway and B in its ARP cache
-	- link layer destination: mark the address of next hop (next router)
-	- steps:
+- Case: now host A wants to send a package to host B, but it doesn't have the link layer address of Gateway and B in its ARP cache
+- link layer destination: mark the address of next hop (next router)
+- steps:
 		1. A finds that B is not in the same LAN through netmask
 		2. A needs to send the package to gateway G1 first
 		3. A doesn't know the link layer address of G1
@@ -42,9 +33,9 @@ main example:
 > So we can say that link layer is hop-by-hop, while network layer is end-to-end
 
 Address Resolution Protocol (ARP):
-	- Goal: the connection between network layer and link layer, to get the MAC address attached to an IP address
-	- How: 
-		1. the source broadcasts an ARP request in its LAN,
-		2. only the device whose IP address matches the ARP request will respond
+- Goal: the connection between network layer and link layer, to get the MAC address attached to an IP address
+- How: 
+	1. the source broadcasts an ARP request in its LAN,
+	2. only the device whose IP address matches the ARP request will respond
 
 
