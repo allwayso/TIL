@@ -5,6 +5,7 @@ series: CS144 · Lectures
 episode: 17
 tags: [CS144,forwarding]
 ---
+conclusion: LPM finds the "best" next hop that the package goes to
 
 Forwarding:
 	- farwarding table:
