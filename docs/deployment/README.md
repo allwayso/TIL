@@ -25,7 +25,7 @@
 | [Deploy TIL blog](../../.github/workflows/deploy-blog.yml) | 推送到 `main`，或手动运行 | 执行 `npm ci` 和 `npm run build`，将 `dist/` 上传为 Pages 构建产物，再部署到 `github-pages` 环境 |
 | [Notify Profile README](../../.github/workflows/notify-profile.yml) | 任意分支推送包含 `.md` 的变更，或手动运行 | [生成索引](../../scripts/generate-index.js)，更新 [index 分支的 index.json](https://github.com/allwayso/TIL/blob/index/index.json)，再通知 [GitHub 个人主页仓库](https://github.com/allwayso/Allwayso/actions) |
 
-两条工作流都拉取完整 Git 历史，让[日期读取逻辑](../../scripts/note-metadata.cjs)能追溯首次提交。博客部署使用 GitHub 自带的工作流权限。跨仓库通知另用 Actions Secret `GH_TOKEN`，维护时只在仓库设置中管理。
+两条工作流都拉取完整 Git 历史，让[日期读取逻辑](../../scripts/note-metadata.mjs)能追溯首次提交。博客部署使用 GitHub 自带的工作流权限。跨仓库通知另用 Actions Secret `GH_TOKEN`，维护时只在仓库设置中管理。
 
 [博客](../../src/lib/notes.js)和个人主页索引都会跳过名为 `README.md` 的文件。本指南因此放在 `docs/deployment/README.md`。更新文档仍会触发工作流，但不会新增文章。其他普通 Markdown 文件即使没有 frontmatter，也可能被收录。
 
@@ -65,6 +65,12 @@ curl.exe --noproxy "*" -I https://www.allwayso.top/
 ```
 
 ## 常见问题
+
+### 文章里出现「缺图」
+
+[渲染器](../../src/lib/render.js) 先以笔记所在目录为起点解析图片路径，再到仓库根目录的 `img/` 中按文件名查找。图片和笔记在同一目录时，可以直接写 `<img src="Pasted image 20261216150007.png" width="600" />`。使用 Markdown 时，可写成 `![ARP](<Pasted image 20261216150007.png>)`。
+
+两处都有同名图片时，优先使用笔记指定的路径。若本地能显示、线上缺图，先检查图片是否已随笔记提交，以及路径的大小写是否与 Git 记录一致。
 
 ### 推送后页面没有更新
 

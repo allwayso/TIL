@@ -27,7 +27,7 @@ const source = 'https://github.com/allwayso/TIL/blob/main/' + note.path.split('/
       <a href={source}>GitHub <ArrowUpRight /></a>
     </div>
     <div class="prose" lang="zh-CN">
-      {note.transcript ? <Transcript note={note} /> : <div set:html={render(note.body)} />}
+      {note.transcript ? <Transcript note={note} /> : <div set:html={render(note)} />}
       {transcript && <details open>
         <summary>双语访谈记录</summary>
         <Transcript note={transcript} />

@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const readMetadata = require("./note-metadata.cjs");
+const { readMetadata } = require("./note-metadata.mjs");
 
 function walk(dir) {
   const results = [];

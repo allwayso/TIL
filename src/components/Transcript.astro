@@ -8,7 +8,7 @@ const { note } = Astro.props;
     <button data-view="zh" aria-pressed="false">中文</button>
     <button data-view="en" aria-pressed="false">English</button>
   </div>
-  <div set:html={render(note.body, true)}></div>
+  <div set:html={render(note)}></div>
 </section>
 <script>
   document.querySelectorAll<HTMLElement>('.transcript').forEach(section => {

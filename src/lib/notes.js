@@ -1,4 +1,4 @@
-import readMetadata from '../../scripts/note-metadata.cjs';
+import { readMetadata } from '../../scripts/note-metadata.mjs';
 
 const sources = import.meta.glob(
   ['/**/*.md', '!/**/README.md', '!/**/node_modules/**', '!/.*/**', '!/dist/**'],

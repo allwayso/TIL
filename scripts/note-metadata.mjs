@@ -1,6 +1,6 @@
-const { execFileSync } = require('node:child_process');
-const { statSync } = require('node:fs');
-const { parse } = require('yaml');
+import { execFileSync } from 'node:child_process';
+import { statSync } from 'node:fs';
+import { parse } from 'yaml';
 
 function publicationDate(value, file) {
   if (value != null && value !== '') {
@@ -23,7 +23,7 @@ function publicationDate(value, file) {
   return statSync(file).mtime.toLocaleDateString('sv-SE', { timeZone: 'Asia/Shanghai' });
 }
 
-module.exports = function readMetadata(source, file) {
+export function readMetadata(source, file) {
   const header = source.match(/^\uFEFF?---[ \t]*\r?\n([\s\S]*?)^---[ \t]*\r?$/m);
   let data = {};
   let body = source;
@@ -36,4 +36,4 @@ module.exports = function readMetadata(source, file) {
     body = source.slice(header[0].length);
   }
   return { data, date: publicationDate(data.date, file), body: body.trim() };
-};
+}

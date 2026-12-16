@@ -1,9 +1,16 @@
+import { posix } from 'node:path';
 import MarkdownIt from 'markdown-it';
 import katex from '@vscode/markdown-it-katex';
 import hljs from 'highlight.js';
 import { notes, slugify } from './notes';
 
-const images = import.meta.glob('/img/**/*', { query: '?url', import: 'default', eager: true });
+const images = import.meta.glob(
+  [
+    '/img/**/*', '/**/*.{png,jpg,jpeg,gif,webp,svg,avif,bmp,ico,apng}',
+    '!/**/node_modules/**', '!/.*/**', '!/dist/**', '!/public/**',
+  ],
+  { query: '?url', import: 'default', eager: true }
+);
 
 const md = new MarkdownIt({
   html: true,
@@ -31,18 +38,30 @@ function wikiLink(_, target) {
   return '[' + text + '](' + match.href + hash + ')';
 }
 
-function localImage(tag, src) {
-  if (/^https?:/.test(src)) return tag;
-  const name = decodeURIComponent(src.split('/').pop());
-  const url = images['/img/' + name];
-  if (url) return tag.replace(src, url);
+function localImage(tag, prefix, src, directory) {
+  if (/^(?:[a-z][\w+.-]*:|\/\/)/i.test(src)) return tag;
+  const file = src.split(/[?#]/, 1)[0];
+  let path;
+  try {
+    path = decodeURIComponent(file);
+  } catch {
+    path = file; // Raw HTML may contain a literal percent sign.
+  }
+  const name = posix.basename(path);
+  // Prefer the note's own attachment, then try the legacy shared image directory.
+  const url = images[posix.resolve(directory, path)] ?? images['/img/' + name];
+  if (url) return prefix + url + tag.slice(prefix.length + file.length);
   const caption = name.replace(/\.[^.]+$/, '').replace(/\.$/, '');
   return '<small>缺图 · ' + md.utils.escapeHtml(caption) + '</small>';
 }
 
-export function render(body, transcript = false) {
-  const markdown = body.replace(/\[\[(.+?)\]\]/g, wikiLink);
-  const html = md.render(markdown).replace(/<img\b[^>]*\bsrc="([^"]+)"[^>]*>/gi, localImage);
-  if (!transcript) return html;
+export function render(note) {
+  const directory = posix.dirname('/' + note.path);
+  const markdown = note.body.replace(/\[\[(.+?)\]\]/g, wikiLink);
+  const html = md.render(markdown).replace(
+    /(<img\b[^>]*?\ssrc\s*=\s*(["']))(.*?)\2[^>]*>/gi,
+    (tag, prefix, quote, src) => localImage(tag, prefix, src, directory)
+  );
+  if (!note.transcript) return html;
   return html.replace(/(<li><a [^>]+>\d+:\d+<\/a>) ([^\n]+)/g, '$1 <span lang="en">$2</span>');
 }
