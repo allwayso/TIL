@@ -20,6 +20,8 @@ tags: [CS144,forwarding]
   └──────── 左侧局域网 ────────┘    └──────── 右侧局域网 ────────┘
 ```
 
+conclusion: 当只知道目标的 IP 地址而不知道链路层地址时，使用 ARP 来获取链路层地址。本节还稍微讨论了一下链路层的工作。
+
 main example:
 	- Case: now host A wants to send a package to host B, but it doesn't have the link layer address of Gateway and B in its ARP cache
 	- link layer destination: mark the address of next hop (next router)
